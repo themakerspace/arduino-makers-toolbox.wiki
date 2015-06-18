@@ -1,6 +1,6 @@
 ## Getting Started
 
-Before we kick off the awesome, there are a few things we need sort out.
+Before we kick off the awesome, there are a few things we need to understand and sort out.
 
 ### What is an Arduino?
 Arduino is an open-source electronics prototyping platform you can use to easily build electronics projects. The physical board you have is an Arduino Leonardo, it contains a [microcontroller](https://en.wikipedia.org/wiki/Microcontroller), which is basically a very small computer and a USB interface. This allows you to connect to the physical world. You can use your Arduino to read from sensors and control switches and mechanical contraptions. 
