@@ -1,5 +1,3 @@
-## Getting Started
-
 Before we kick off the awesome, there are a few things we need to understand and sort out.
 
 ### What is an Arduino?
