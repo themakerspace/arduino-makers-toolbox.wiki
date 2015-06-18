@@ -1,4 +1,4 @@
-[[Home]]
-[[Getting Started]]
-[[What's in your toolbox?]]
-[[List of awesome projects]]
+* [[Home]]
+* [[Getting Started]]
+* [[What's in your toolbox?]]
+* [[Awesome projects]]
